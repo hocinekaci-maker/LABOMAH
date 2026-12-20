@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mot de passe oublie ?</title>
+    <link rel="stylesheet" href="/assets/style.css?v=20260526-premium-buttons" />
+  </head>
+  <body class="labomah-theme">
+    <main class="auth-shell">
+      <section class="auth-card">
+        <h1>Mot de passe oublie ?</h1>
+        <p class="subtitle">
+          Saisissez votre email. Si le compte existe, vous recevrez un lien de reinitialisation.
+        </p>
+
+        <form id="forgotForm" class="form visible">
+          <label>Email</label>
+          <input id="forgotEmail" name="email" type="email" required />
+
+          <label id="forgotCaptchaLabel" class="captcha-label">Captcha</label>
+          <div class="captcha-row">
+            <input
+              id="forgotCaptchaAnswer"
+              name="captchaAnswer"
+              type="text"
+              placeholder="Votre reponse"
+              required
+            />
+            <button id="forgotCaptchaRefresh" type="button" class="ghost captcha-refresh">Nouveau</button>
+          </div>
+          <input id="forgotCaptchaToken" name="captchaToken" type="hidden" />
+
+          <button type="submit" class="primary">Envoyer le lien</button>
+        </form>
+
+        <p id="forgotMessage" class="message"></p>
+        <div class="quick-links">
+          <a class="link-btn" href="/espace-patient.html">Retour</a>
+        </div>
+      </section>
+    </main>
+    <script src="/assets/mot-de-passe-oublie.js"></script>
+  </body>
+</html>

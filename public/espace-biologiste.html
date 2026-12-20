@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LABOMAH - Espace Biologiste</title>
+    <link rel="stylesheet" href="/assets/style.css?v=bo-20260525-3" />
+  </head>
+  <body class="labomah-theme biologist-space">
+    <main class="auth-shell">
+      <section class="auth-card bio-card">
+        <div class="card-topbar">
+          <div class="logo-line">
+            <span class="brand-logo-wrap">
+              <img class="brand-logo" src="/assets/labomah-icon.png" alt="Logo LABOMAH" />
+            </span>
+            <span class="brand-mini">LABOMAH</span>
+          </div>
+          <select class="space-select" data-space-switch data-current-space="/espace-biologiste.html" aria-label="Choix d'espace">
+            <option value="/espace-patient.html">Espace Patient</option>
+            <option value="/espace-biologiste.html" selected>Espace biologiste</option>
+          </select>
+        </div>
+
+        <h1>Acces reserve au biologiste</h1>
+        <p class="subtitle">espace de saisir les informations patient</p>
+
+        <form id="backofficeForm" class="form visible">
+          <label>Etat de l'analyse</label>
+          <div class="mode-switch" id="reportStatusModes">
+            <label class="mode-option">
+              <input id="statusPending" type="radio" name="reportStatus" value="sample_received" checked />
+              <span>Reception / pre-analytique</span>
+            </label>
+            <label class="mode-option">
+              <input id="statusReady" type="radio" name="reportStatus" value="ready" />
+              <span>Resultats valides et disponibles</span>
+            </label>
+          </div>
+
+          <input id="internalKey" type="password" placeholder="Cle interne" required />
+          <input id="patientEmail" placeholder="Email patient" type="email" required />
+          <input id="dossierNumber" type="text" placeholder="Ex: 123C0101BC0001" required />
+          <input id="patientBirthDate" placeholder="Date de naissance" type="date" required />
+          <input id="analysisName" placeholder="Analyse" type="text" required />
+
+          <label for="labSection">Section laboratoire</label>
+          <select id="labSection">
+            <option value="biochemistry">Biochimie</option>
+            <option value="hematology">Hematologie</option>
+            <option value="microbiology">Microbiologie</option>
+            <option value="serology">Serologie</option>
+            <option value="molecular">Biologie moleculaire</option>
+            <option value="immunology">Immunologie</option>
+            <option value="pathology">Anatomopathologie</option>
+          </select>
+
+          <label for="sampleType">Type d'echantillon</label>
+          <select id="sampleType">
+            <option value="blood">Sang</option>
+            <option value="urine">Urine</option>
+            <option value="stool">Selles</option>
+            <option value="swab">Ecouvillon</option>
+            <option value="saliva">Salive</option>
+            <option value="tissue">Biopsie/Tissu</option>
+          </select>
+
+          <label for="receivedAt">Reception laboratoire</label>
+          <input id="receivedAt" type="datetime-local" />
+
+
+
+
+          <div id="pdfRow">
+            <input id="pdfFile" placeholder="PDF du rapport" type="file" accept="application/pdf" />
+          </div>
+
+          <button id="submitBtn" type="submit" class="primary">Enregistrer en attente</button>
+        </form>
+
+        <p id="backofficeMessage" class="message"></p>
+      </section>
+    </main>
+    <script src="/assets/space-switch.js"></script>
+    <script src="/assets/espace-biologiste.js?v=20260528-sample-received"></script>
+  </body>
+</html>

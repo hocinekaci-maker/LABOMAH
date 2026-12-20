@@ -1,0 +1,24 @@
+{
+  "name": "pfe-groupe2-portail-patient",
+  "version": "1.0.0",
+  "description": "Portail Patient securise - PFE Groupe 2",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "seed": "node src/scripts/seedDemo.js"
+  },
+  "keywords": [],
+  "author": "PFE Groupe 2",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.4.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "nodemailer": "^8.0.7",
+    "pdfkit": "^0.18.0"
+  }
+}

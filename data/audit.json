@@ -1,0 +1,1584 @@
+[
+  {
+    "id": "ed11a403-ddfc-4565-8ea6-cb0e39f35cad",
+    "createdAt": "2026-05-25T08:26:50.657Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<ea5e2caf-8a56-43fa-8712-dce1b3adc809@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-05-25T08:36:48.623Z"
+  },
+  {
+    "id": "37c02f20-2b13-4c0b-86e0-1a1d05f29aab",
+    "createdAt": "2026-05-25T08:27:11.068Z",
+    "event": "auth.login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "f5b6386d-c348-46d6-94e4-b191d42f0c3d",
+    "createdAt": "2026-05-25T08:30:35.932Z",
+    "event": "auth.logout",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "7a0e577a-72fb-4d09-9f03-c1579a7b1817",
+    "createdAt": "2026-05-25T09:33:58.514Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<ac0a4b73-761f-4b3f-aba3-1e2f8089bf74@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-05-25T09:43:56.515Z"
+  },
+  {
+    "id": "895fdca2-ecaa-4cbe-908e-78816ff8ffd1",
+    "createdAt": "2026-05-25T09:34:22.324Z",
+    "event": "auth.login_failed",
+    "email": "hcnkc04@gmail.com",
+    "reason": "bad_code"
+  },
+  {
+    "id": "68025d0e-b60b-43f5-8a7a-c840cf8891a8",
+    "createdAt": "2026-05-25T09:34:25.371Z",
+    "event": "auth.login_failed",
+    "email": "hcnkc04@gmail.com",
+    "reason": "bad_code"
+  },
+  {
+    "id": "c9833c44-26dd-4625-8d9d-4714a189c853",
+    "createdAt": "2026-05-25T09:34:27.039Z",
+    "event": "auth.login_failed",
+    "email": "hcnkc04@gmail.com",
+    "reason": "bad_code"
+  },
+  {
+    "id": "5c90543c-f2cd-4f29-a54a-4e2d71b7fdbc",
+    "createdAt": "2026-05-25T09:34:47.174Z",
+    "event": "auth.login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "16a8985a-eee1-494e-a45a-9539934d67da",
+    "createdAt": "2026-05-25T10:02:42.370Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<53a34eb9-a65c-4703-a6fd-525252be02fc@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-05-25T10:12:40.415Z"
+  },
+  {
+    "id": "d5e20553-cabc-409e-a233-30b55375dec1",
+    "createdAt": "2026-05-25T10:03:05.822Z",
+    "event": "auth.login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "c61e1652-1b06-465b-847e-9a4e5a5a85e0",
+    "createdAt": "2026-05-25T10:04:24.397Z",
+    "event": "auth.logout",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "ae41b9cc-49ce-44de-adb9-d8b44cfb3869",
+    "createdAt": "2026-05-25T10:22:38.650Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<b48c8b8c-055b-4f9f-a3ee-9f851217109c@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-05-25T10:32:37.141Z"
+  },
+  {
+    "id": "6a1f65d6-3b88-4475-b164-cc5f76cce55a",
+    "createdAt": "2026-05-25T10:22:55.290Z",
+    "event": "auth.login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "932983a9-eaf1-4a1f-9a65-bf6639b6b5a3",
+    "createdAt": "2026-05-25T10:33:38.783Z",
+    "event": "report.created",
+    "reportId": "4f3f3ec8-2805-4327-802a-640023066f19",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "dossierNumber": "123AB456CD789EF",
+    "status": "pending",
+    "source": "internal_api"
+  },
+  {
+    "id": "ff490282-3459-4ac0-8299-f042f28c25f1",
+    "createdAt": "2026-05-25T10:39:31.149Z",
+    "event": "auth.logout",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "db489912-ed03-4708-8746-384101429fe9",
+    "createdAt": "2026-05-25T10:47:32.224Z",
+    "event": "auth.code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "dossierNumber": "123AB456CD789EF",
+    "mode": "smtp",
+    "messageId": "<8ec06018-f74e-40fc-9a99-548725748cdd@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-05-25T10:57:30.628Z"
+  },
+  {
+    "id": "9650fe32-5cc9-407d-8f12-6725a14ba264",
+    "createdAt": "2026-05-25T10:47:51.209Z",
+    "event": "auth.code_login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "dossierNumber": "123AB456CD789EF"
+  },
+  {
+    "id": "5abebf34-1d2d-4828-9f6d-1bbae4c72de2",
+    "createdAt": "2026-05-25T10:48:12.693Z",
+    "event": "auth.logout",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "58f04a4b-cae8-4515-b9b4-6ad47ecb5bf8",
+    "createdAt": "2026-05-26T14:41:40.895Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<42742414-35db-4fb7-b9cb-65e49576b5b8@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-05-26T14:51:39.007Z"
+  },
+  {
+    "id": "28ac4ede-888a-43eb-98d2-c222ede53f7b",
+    "createdAt": "2026-05-26T14:42:01.601Z",
+    "event": "auth.login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "37e081cc-6c7f-4628-a542-e5838e324a38",
+    "createdAt": "2026-05-26T14:42:54.155Z",
+    "event": "auth.logout",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "3e4e8ad3-5142-478d-b5fa-07c8b041f7e5",
+    "createdAt": "2026-05-26T14:48:28.549Z",
+    "event": "report.updated_to_ready",
+    "reportId": "4f3f3ec8-2805-4327-802a-640023066f19",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "dossierNumber": "123AB456CD789EF",
+    "status": "ready",
+    "source": "internal_api"
+  },
+  {
+    "id": "3fc583ad-20d5-4982-a121-6f4be9804037",
+    "createdAt": "2026-05-26T14:49:47.837Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<84ecb9c3-1a06-473a-951b-de6c853e8b18@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-05-26T14:59:46.636Z"
+  },
+  {
+    "id": "45bfaab2-4faf-4bed-bca7-3895a9bd1690",
+    "createdAt": "2026-05-26T14:50:03.177Z",
+    "event": "auth.login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "1fec2227-da6b-4ab7-b6cb-babfca80e8dd",
+    "createdAt": "2026-05-27T08:57:52.973Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<e667f335-565e-4516-9f63-76fc0da9751b@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-05-27T09:07:51.201Z"
+  },
+  {
+    "id": "8d835e11-0ff2-4276-bbee-242e3ed7c25f",
+    "createdAt": "2026-05-27T08:58:14.988Z",
+    "event": "auth.login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "59762f0f-12f1-485b-8821-8d319aeb6f3d",
+    "createdAt": "2026-05-27T09:47:27.644Z",
+    "event": "auth.logout",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "4bf7fbaa-8523-4234-971f-bb67b74f97d4",
+    "createdAt": "2026-05-27T09:50:36.948Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<d4162bb3-a8c1-434c-a9b1-a86ef2fd7190@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-05-27T10:00:34.885Z"
+  },
+  {
+    "id": "962ff7de-71ef-4ed9-87c4-6616948bf03c",
+    "createdAt": "2026-05-27T09:50:46.694Z",
+    "event": "auth.login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "aad91831-0263-4846-bf3a-f48ab5ea6696",
+    "createdAt": "2026-05-27T13:56:49.696Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<7ec7de3f-c9c0-4a39-b8c0-dc4629d304ac@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-05-27T14:06:48.422Z"
+  },
+  {
+    "id": "7bc72475-02bd-4cf9-b27b-c82f9813f45b",
+    "createdAt": "2026-05-27T13:57:01.318Z",
+    "event": "auth.login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "8cc804d2-29f5-460a-83f0-4795ea17b679",
+    "createdAt": "2026-05-27T14:13:44.401Z",
+    "event": "auth.logout",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "7b785722-8186-4f32-9206-ebf34c42dbe3",
+    "createdAt": "2026-05-27T14:14:05.097Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<4ee349eb-5b4e-4721-8059-78909980d1dd@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-05-27T14:24:03.336Z"
+  },
+  {
+    "id": "727363bc-2815-429f-9270-af3ecf10cbc9",
+    "createdAt": "2026-05-27T14:14:16.274Z",
+    "event": "auth.login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "62a325e9-07fa-4d93-ab8b-b7f0fef98a96",
+    "createdAt": "2026-05-27T14:19:13.199Z",
+    "event": "auth.logout",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "a1029410-bc6e-4013-89b6-bd6c2c287245",
+    "createdAt": "2026-05-27T14:20:23.953Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<af0b64b0-892c-41d3-9416-550e5d1df59a@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-05-27T14:30:22.768Z"
+  },
+  {
+    "id": "af4b9730-db38-45a0-91f1-50985dcf3577",
+    "createdAt": "2026-05-27T14:20:37.432Z",
+    "event": "auth.login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "7c77ef89-9966-4600-ac26-af332f0b7b0b",
+    "createdAt": "2026-05-27T14:38:43.850Z",
+    "event": "auth.logout",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "0a12ffda-c790-4742-b4b0-779abee83b54",
+    "createdAt": "2026-05-27T14:46:10.477Z",
+    "event": "report.created",
+    "reportId": "4e8f1af5-9f6a-41c1-9a1d-da4729e4222f",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "dossierNumber": "123AB456CD789EF",
+    "status": "pending",
+    "source": "internal_api"
+  },
+  {
+    "id": "0cdb11ae-5140-45d9-b408-5564ddf6f2ff",
+    "createdAt": "2026-05-27T14:46:42.567Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<4ddf4863-f51f-4c32-9891-d227582b7b7a@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-05-27T14:56:41.343Z"
+  },
+  {
+    "id": "a1cbda3d-7226-4744-ad81-13358771e3ad",
+    "createdAt": "2026-05-27T14:46:56.068Z",
+    "event": "auth.login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "86dc3f9b-8a14-4090-aecc-e4240b17ded4",
+    "createdAt": "2026-05-28T14:01:12.407Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<b85e2c3c-1425-4b1a-9bb8-e064a27a42b7@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-05-28T14:11:10.722Z"
+  },
+  {
+    "id": "6c43dd1b-62ec-4516-9b48-349f10c049f4",
+    "createdAt": "2026-05-28T14:01:41.967Z",
+    "event": "auth.login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "5d7912f6-b88d-447a-be02-e6b2a0b55a05",
+    "createdAt": "2026-05-28T14:06:16.485Z",
+    "event": "auth.logout",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "d6a7107a-ad95-4b20-a2b2-292f474ce7e4",
+    "createdAt": "2026-05-28T14:09:16.680Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<7e71254b-ec2c-4439-8b8d-899cc647b080@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-05-28T14:19:15.726Z"
+  },
+  {
+    "id": "2dfcad7f-4905-49a7-a401-1bdb9fa07018",
+    "createdAt": "2026-05-28T14:09:28.049Z",
+    "event": "auth.login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "15ec8d53-0059-4bfd-9870-4528843717ed",
+    "createdAt": "2026-05-28T14:09:28.139Z",
+    "event": "auth.login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "416296b3-bc9d-4fcd-a38f-15ebd6576577",
+    "createdAt": "2026-05-28T14:10:55.761Z",
+    "event": "report.created",
+    "reportId": "03d7ad8f-0c5b-4299-8b1f-af0c15a42884",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "dossierNumber": "123AB456CD789EF",
+    "status": "pending",
+    "source": "internal_api"
+  },
+  {
+    "id": "f8aa0e3e-8dae-49b0-83ce-42ac0b8481e7",
+    "createdAt": "2026-05-28T14:19:25.261Z",
+    "event": "auth.logout",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "108b7f03-b314-4f24-9fb1-4f50de022b79",
+    "createdAt": "2026-05-28T14:19:53.368Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<c2b9367d-52e7-4fbb-9561-2c269da4e398@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-05-28T14:29:52.129Z"
+  },
+  {
+    "id": "5115b6e8-9fd1-4c33-a86d-46f288237cfe",
+    "createdAt": "2026-05-28T14:20:05.502Z",
+    "event": "auth.login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "42f7a053-94e2-46d7-92db-a9c5a5db91a3",
+    "createdAt": "2026-05-28T14:34:00.295Z",
+    "event": "report.created",
+    "reportId": "c314e544-17a8-4b64-9174-3bc44dc82e9d",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "dossierNumber": "123AB456CD789EF",
+    "status": "pending",
+    "source": "internal_api"
+  },
+  {
+    "id": "ed2dd196-14e6-499c-b8ad-7e997725e539",
+    "createdAt": "2026-05-29T14:23:08.888Z",
+    "event": "report.created",
+    "reportId": "b3a66fc8-c96f-4c1e-9d3b-30ab29afb202",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "dossierNumber": "123AB456CD789EF",
+    "status": "sample_received",
+    "source": "internal_api"
+  },
+  {
+    "id": "77ff4ded-a805-467d-b391-fec3b92f28f8",
+    "createdAt": "2026-05-29T14:23:43.986Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<71ace157-3606-46e6-bebb-912c9dc6328d@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-05-29T14:33:42.723Z"
+  },
+  {
+    "id": "62e01a77-4c50-458e-87db-b2b8cd7669c5",
+    "createdAt": "2026-05-29T14:23:56.003Z",
+    "event": "auth.login_code_send_failed",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "error": "connect ETIMEDOUT 74.125.71.109:587"
+  },
+  {
+    "id": "b1b11bd4-e305-4f92-84d7-9ecffc8aa579",
+    "createdAt": "2026-05-29T14:23:58.128Z",
+    "event": "auth.login_failed",
+    "email": "hcnkc04@gmail.com",
+    "reason": "missing"
+  },
+  {
+    "id": "df9580e7-c04c-40ac-b0d7-df1af9150f5e",
+    "createdAt": "2026-05-29T14:24:00.559Z",
+    "event": "auth.login_failed",
+    "email": "hcnkc04@gmail.com",
+    "reason": "missing"
+  },
+  {
+    "id": "1de8dd07-f6f8-4217-8f9b-1d38f94a4a99",
+    "createdAt": "2026-05-29T14:24:23.993Z",
+    "event": "auth.login_failed",
+    "email": "hcnkc04@gmail.com",
+    "reason": "missing"
+  },
+  {
+    "id": "0fd91adb-6ae3-46f3-bb68-653d808b145f",
+    "createdAt": "2026-05-29T14:27:29.023Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<7fc2a477-60e0-4bd6-b436-284eddad53ab@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-05-29T14:37:27.948Z"
+  },
+  {
+    "id": "bb50a437-a439-43aa-b999-44c572f9c441",
+    "createdAt": "2026-05-29T14:27:40.063Z",
+    "event": "auth.login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "86e241bd-590d-48b2-9915-016e8293d481",
+    "createdAt": "2026-05-29T14:28:38.475Z",
+    "event": "auth.logout",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "ad2ef31c-104e-4068-bfa5-40f235a021ae",
+    "createdAt": "2026-05-29T14:29:12.115Z",
+    "event": "auth.login_code_sent",
+    "patientId": "dbc4d397-47e9-424c-b159-d876feeb3c4e",
+    "email": "hcnkc23@gmail.com",
+    "mode": "smtp",
+    "messageId": "<59e9c05e-6cef-4d53-bb44-5e0918df13f6@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-05-29T14:39:11.004Z"
+  },
+  {
+    "id": "603c1929-6c63-4771-bc13-a95a9cd7b565",
+    "createdAt": "2026-05-29T14:29:32.514Z",
+    "event": "auth.login_success",
+    "patientId": "dbc4d397-47e9-424c-b159-d876feeb3c4e",
+    "email": "hcnkc23@gmail.com"
+  },
+  {
+    "id": "96499067-20a2-43aa-a681-d9e020bf2413",
+    "createdAt": "2026-05-29T14:32:13.639Z",
+    "event": "auth.logout",
+    "patientId": "dbc4d397-47e9-424c-b159-d876feeb3c4e",
+    "email": "hcnkc23@gmail.com"
+  },
+  {
+    "id": "bbe9e66d-41db-4dc7-8a0a-0b129ff7c893",
+    "createdAt": "2026-05-29T14:32:33.422Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<810d1aa6-bbbe-4809-ace6-5162b77bc54b@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-05-29T14:42:32.348Z"
+  },
+  {
+    "id": "3225147e-25d3-4172-bf52-078b26a36fdf",
+    "createdAt": "2026-05-29T14:32:50.926Z",
+    "event": "auth.login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "54f0b9c3-0c2c-434c-94fc-1a2fdb585abe",
+    "createdAt": "2026-05-29T14:58:58.105Z",
+    "event": "report.created",
+    "reportId": "51f033cd-fdb3-4d89-989b-99c334f92c00",
+    "patientId": "dbc4d397-47e9-424c-b159-d876feeb3c4e",
+    "dossierNumber": "123AB456CD789EG",
+    "status": "pending",
+    "source": "unknown"
+  },
+  {
+    "id": "1607e9f4-bbcc-4bf1-9630-dd4c4ab75792",
+    "createdAt": "2026-05-29T18:25:50.028Z",
+    "event": "auth.login_code_sent",
+    "patientId": "dbc4d397-47e9-424c-b159-d876feeb3c4e",
+    "email": "hcnkc23@gmail.com",
+    "mode": "smtp",
+    "messageId": "<61a2cbd9-f249-4a0a-8891-5b19eefef016@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-05-29T18:35:48.667Z"
+  },
+  {
+    "id": "ea1dc8b2-5ab3-4045-b01f-e4194500a702",
+    "createdAt": "2026-05-29T18:26:13.423Z",
+    "event": "auth.login_success",
+    "patientId": "dbc4d397-47e9-424c-b159-d876feeb3c4e",
+    "email": "hcnkc23@gmail.com"
+  },
+  {
+    "id": "ece4b12d-9d51-4758-84ff-3d4d5447c477",
+    "createdAt": "2026-05-29T18:26:51.454Z",
+    "event": "auth.logout",
+    "patientId": "dbc4d397-47e9-424c-b159-d876feeb3c4e",
+    "email": "hcnkc23@gmail.com"
+  },
+  {
+    "id": "53a0952c-9b0e-40f1-8c09-14a30d47405e",
+    "createdAt": "2026-05-29T18:30:12.903Z",
+    "event": "auth.login_code_sent",
+    "patientId": "dbc4d397-47e9-424c-b159-d876feeb3c4e",
+    "email": "hcnkc23@gmail.com",
+    "mode": "smtp",
+    "messageId": "<1af72daa-7ae4-4d87-8562-4dcf3948c156@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-05-29T18:40:11.496Z"
+  },
+  {
+    "id": "b4311bb2-dcf5-4fc7-bc9e-cca4f9a44e75",
+    "createdAt": "2026-05-29T18:30:51.303Z",
+    "event": "auth.login_success",
+    "patientId": "dbc4d397-47e9-424c-b159-d876feeb3c4e",
+    "email": "hcnkc23@gmail.com"
+  },
+  {
+    "id": "40f264f6-d51b-4ccc-be21-8585cab6bf30",
+    "createdAt": "2026-05-29T18:31:45.741Z",
+    "event": "report.created",
+    "reportId": "f0d21041-6b58-41ba-9dc4-fd5cc262e786",
+    "patientId": "dbc4d397-47e9-424c-b159-d876feeb3c4e",
+    "dossierNumber": "123AB456CD789EG",
+    "status": "sample_received",
+    "source": "internal_api"
+  },
+  {
+    "id": "8d02fbe8-41de-4cb9-858d-45821aaca61f",
+    "createdAt": "2026-05-30T18:30:54.011Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<560be6e0-0d29-44e2-b47a-0ca49410364c@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-05-30T18:40:51.066Z"
+  },
+  {
+    "id": "4fa3429e-1f29-4dbd-9a34-594854754b92",
+    "createdAt": "2026-05-30T18:31:13.852Z",
+    "event": "auth.login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "649b28bd-f2e3-4b73-ba31-f8fd3a7e1ede",
+    "createdAt": "2026-05-30T18:32:47.428Z",
+    "event": "auth.logout",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "8d9ab4ad-b800-40cd-a263-b178e11843b3",
+    "createdAt": "2026-05-31T07:27:38.592Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<7369267d-f0b2-4a05-b679-53d76a5241de@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-05-31T07:37:34.824Z"
+  },
+  {
+    "id": "1bc8d0d6-6f84-4269-9814-0bfed1e85d67",
+    "createdAt": "2026-05-31T07:27:58.323Z",
+    "event": "auth.login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "acc63b70-ca70-4121-9cf9-0ed676f3a901",
+    "createdAt": "2026-05-31T07:34:21.658Z",
+    "event": "auth.logout",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "16dd4df0-421d-4d24-aadf-1f2d2c172feb",
+    "createdAt": "2026-05-31T07:39:46.860Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<14e7b49e-b3f6-438f-86a7-7d83f55d1764@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-05-31T07:49:44.301Z"
+  },
+  {
+    "id": "29e988e1-23e3-491b-ae3d-b2f5e5578734",
+    "createdAt": "2026-05-31T07:40:02.148Z",
+    "event": "auth.login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "498650e1-fe8b-4683-9911-f08de643d33d",
+    "createdAt": "2026-05-31T07:41:25.952Z",
+    "event": "auth.logout",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "4968e71b-98ee-45ed-9bdf-fb658b6a422e",
+    "createdAt": "2026-05-31T10:07:19.204Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<36d331e7-bb0e-41c9-9410-fc2afeaf7510@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-05-31T10:17:16.248Z"
+  },
+  {
+    "id": "25784988-434a-4809-93a4-9af974a7b6ad",
+    "createdAt": "2026-05-31T10:07:31.307Z",
+    "event": "auth.login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "a33c5836-3250-4561-848a-4f8b391d7487",
+    "createdAt": "2026-05-31T10:15:32.115Z",
+    "event": "auth.logout",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "74f11337-add5-4865-a86b-07e198860d4a",
+    "createdAt": "2026-05-31T19:56:50.949Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<ef78a8c6-87f8-48a7-af22-6bfbbc2f841c@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-05-31T20:06:49.065Z"
+  },
+  {
+    "id": "f27f58da-a85d-4697-b261-31fa4583fc2a",
+    "createdAt": "2026-05-31T19:57:16.136Z",
+    "event": "auth.login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "4743f7af-6fa4-49fd-8777-c18d8d4d686c",
+    "createdAt": "2026-05-31T20:00:49.901Z",
+    "event": "auth.logout",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "915a5e44-f232-4099-beb0-710a82d9c28f",
+    "createdAt": "2026-05-31T20:12:47.399Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<2f1b0a9f-3696-47c7-81b3-a7180d6f2860@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-05-31T20:22:45.035Z"
+  },
+  {
+    "id": "7a11a9f3-88b4-4ac9-8308-974f1de5bf1e",
+    "createdAt": "2026-05-31T20:13:04.998Z",
+    "event": "auth.login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "5c28ae67-a055-469b-aba7-38f1d2f8e553",
+    "createdAt": "2026-05-31T20:17:17.245Z",
+    "event": "auth.logout",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "a049b7f4-ecc8-4900-87ad-4af1e8fe523c",
+    "createdAt": "2026-05-31T20:22:01.543Z",
+    "event": "auth.login_code_sent",
+    "patientId": "dbc4d397-47e9-424c-b159-d876feeb3c4e",
+    "email": "hcnkc23@gmail.com",
+    "mode": "smtp",
+    "messageId": "<f8be2a9f-bd95-49b1-9224-ed57effeb79a@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-05-31T20:31:59.422Z"
+  },
+  {
+    "id": "2b7bf2ad-8e40-4d0d-9f87-602ded482e74",
+    "createdAt": "2026-05-31T20:22:18.503Z",
+    "event": "auth.login_success",
+    "patientId": "dbc4d397-47e9-424c-b159-d876feeb3c4e",
+    "email": "hcnkc23@gmail.com"
+  },
+  {
+    "id": "86dfa07c-8209-4ec7-a40b-c3ddf537beda",
+    "createdAt": "2026-06-01T13:38:14.708Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<ebae5151-eb91-4145-bfa2-39c95ab3a893@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-06-01T13:48:13.146Z"
+  },
+  {
+    "id": "40fcda4e-1900-4d57-8410-cad6306ddd10",
+    "createdAt": "2026-06-01T13:38:32.981Z",
+    "event": "auth.login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "19d2dfb9-c1bf-486d-bbc7-15dd9eb4e1b9",
+    "createdAt": "2026-06-01T20:23:37.787Z",
+    "event": "auth.login_code_sent",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "email": "luckase40@gmail.com",
+    "mode": "smtp",
+    "messageId": "<19723189-dd84-4995-a2c7-d589329260d0@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-06-01T20:33:36.180Z"
+  },
+  {
+    "id": "5c69e9a0-92cd-4de3-a9fc-f1435a496b07",
+    "createdAt": "2026-06-01T20:24:06.615Z",
+    "event": "auth.login_success",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "email": "luckase40@gmail.com"
+  },
+  {
+    "id": "fb930037-5b1f-4242-aaef-425a5ab5c68e",
+    "createdAt": "2026-06-01T20:24:47.109Z",
+    "event": "auth.logout",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "email": "luckase40@gmail.com"
+  },
+  {
+    "id": "ae9a2ec0-91c1-4ebb-8672-2821b908145c",
+    "createdAt": "2026-06-01T20:24:56.706Z",
+    "event": "auth.login_code_sent",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "email": "luckase40@gmail.com",
+    "mode": "smtp",
+    "messageId": "<6968ddc4-4a91-4d2b-92ca-8607217d9768@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-06-01T20:34:55.367Z"
+  },
+  {
+    "id": "b0c4ecfa-5a81-416a-a464-f0d52ae2e8dd",
+    "createdAt": "2026-06-01T20:25:32.391Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<92d37890-5080-45bc-89d5-cf87e4afa3c3@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-06-01T20:35:31.327Z"
+  },
+  {
+    "id": "c2dab352-c889-48d8-8e52-57fb7460087b",
+    "createdAt": "2026-06-01T20:25:52.764Z",
+    "event": "auth.login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "88943624-5b49-40e2-bfc3-bc6a99d0ad42",
+    "createdAt": "2026-06-01T20:26:04.700Z",
+    "event": "auth.logout",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "2beae015-bc85-4a69-bea8-2a5ecb4545dd",
+    "createdAt": "2026-06-01T21:16:36.377Z",
+    "event": "auth.login_code_sent",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "email": "luckase40@gmail.com",
+    "mode": "smtp",
+    "messageId": "<772ddce0-8e55-4020-b9b3-b39da8471999@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-06-01T21:26:34.865Z"
+  },
+  {
+    "id": "cdac88a4-3898-4b8c-8a1b-eb2738e9b3d7",
+    "createdAt": "2026-06-01T21:17:17.559Z",
+    "event": "auth.login_success",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "email": "luckase40@gmail.com"
+  },
+  {
+    "id": "784f833c-ab49-415a-8780-63af37221300",
+    "createdAt": "2026-06-01T21:17:25.223Z",
+    "event": "auth.logout",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "email": "luckase40@gmail.com"
+  },
+  {
+    "id": "3176df51-6a65-426a-a4e2-9e4e573e4545",
+    "createdAt": "2026-06-01T21:18:46.000Z",
+    "event": "report.created",
+    "reportId": "310e1a82-1523-4450-a5c4-9e99d6f0d4f3",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "dossierNumber": "123AB",
+    "status": "sample_received",
+    "source": "internal_api"
+  },
+  {
+    "id": "4a86cf5a-ba3a-4c7a-9ceb-1445fe5d2583",
+    "createdAt": "2026-06-01T21:19:06.358Z",
+    "event": "auth.login_code_sent",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "email": "luckase40@gmail.com",
+    "mode": "smtp",
+    "messageId": "<5edf27a5-9ee9-4083-81ce-01f2b08454d9@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-06-01T21:29:03.311Z"
+  },
+  {
+    "id": "a5140e19-203f-4ae0-9a0d-bfbc0de7c692",
+    "createdAt": "2026-06-01T21:19:42.071Z",
+    "event": "auth.login_success",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "email": "luckase40@gmail.com"
+  },
+  {
+    "id": "15889967-c156-4a74-8779-23b4e2bc5af7",
+    "createdAt": "2026-06-01T21:36:17.129Z",
+    "event": "report.updated_to_ready",
+    "reportId": "310e1a82-1523-4450-a5c4-9e99d6f0d4f3",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "dossierNumber": "123AB",
+    "status": "ready",
+    "source": "internal_api"
+  },
+  {
+    "id": "00e47acd-8af7-4441-83a0-b4efbb30defd",
+    "createdAt": "2026-06-01T22:02:17.217Z",
+    "event": "auth.logout",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "email": "luckase40@gmail.com"
+  },
+  {
+    "id": "6a997275-842c-42d6-befc-bcffb4351295",
+    "createdAt": "2026-06-01T22:03:53.674Z",
+    "event": "auth.login_code_sent",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "email": "luckase40@gmail.com",
+    "mode": "smtp",
+    "messageId": "<e633fd1f-879a-42be-a32d-9cf48c10344f@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-06-01T22:13:52.437Z"
+  },
+  {
+    "id": "678ad18d-6004-48ae-8755-5e6748b33000",
+    "createdAt": "2026-06-01T22:04:15.636Z",
+    "event": "auth.login_success",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "email": "luckase40@gmail.com"
+  },
+  {
+    "id": "a36bf9a4-f3de-4fc2-bf88-b6d6bebb310f",
+    "createdAt": "2026-06-01T22:13:35.325Z",
+    "event": "auth.logout",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "email": "luckase40@gmail.com"
+  },
+  {
+    "id": "c2547e4d-3e9d-45c1-911f-d42eb48021a7",
+    "createdAt": "2026-06-01T22:43:52.876Z",
+    "event": "auth.login_code_sent",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "email": "luckase40@gmail.com",
+    "mode": "smtp",
+    "messageId": "<0e055305-d4bb-4565-b7de-77c964ac813a@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-06-01T22:53:51.229Z"
+  },
+  {
+    "id": "f06326ab-bfa6-433d-8e61-74d445a86b98",
+    "createdAt": "2026-06-01T22:48:28.324Z",
+    "event": "auth.login_code_sent",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "email": "luckase40@gmail.com",
+    "mode": "smtp",
+    "messageId": "<6b8d9e14-f35e-4e03-a684-ec778215deac@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-06-01T22:58:26.544Z"
+  },
+  {
+    "id": "5fee7cf2-5f36-4699-96da-31d3a3913946",
+    "createdAt": "2026-06-01T22:48:52.747Z",
+    "event": "auth.login_success",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "email": "luckase40@gmail.com"
+  },
+  {
+    "id": "4945d76f-eb0d-47a5-9da7-76f2e00a8610",
+    "createdAt": "2026-06-01T22:51:26.027Z",
+    "event": "auth.logout",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "email": "luckase40@gmail.com"
+  },
+  {
+    "id": "999712ec-1328-4878-840a-a8f6296e19ac",
+    "createdAt": "2026-06-01T22:52:28.150Z",
+    "event": "report.created",
+    "reportId": "e0368aa9-d484-46ca-b126-352794ff4a16",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "dossierNumber": "123AB",
+    "status": "ready",
+    "source": "internal_api"
+  },
+  {
+    "id": "579fdf6c-0e44-4101-919d-0f2ce05c3751",
+    "createdAt": "2026-06-01T22:52:45.641Z",
+    "event": "auth.captcha_failed",
+    "reason": "unknown",
+    "route": "login_request_code",
+    "email": "luckase40@gmail.com"
+  },
+  {
+    "id": "964f75df-9fc0-4069-b2f9-b2c0605fb98f",
+    "createdAt": "2026-06-01T22:52:52.146Z",
+    "event": "auth.login_code_sent",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "email": "luckase40@gmail.com",
+    "mode": "smtp",
+    "messageId": "<a7a8c8cf-e17c-4be9-8e21-3a3c0fa5571b@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-06-01T23:02:50.882Z"
+  },
+  {
+    "id": "605fc2b2-ed22-41f7-82f2-9e622044dea9",
+    "createdAt": "2026-06-01T22:53:09.914Z",
+    "event": "auth.login_success",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "email": "luckase40@gmail.com"
+  },
+  {
+    "id": "7b2b27c2-cd6b-4830-a61a-f77284ae106e",
+    "createdAt": "2026-06-02T23:22:15.696Z",
+    "event": "auth.password_reset_email_sent",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "email": "luckase40@gmail.com",
+    "mode": "smtp",
+    "messageId": "<8e43cfd5-3754-4178-900e-ecbb64b3f2ec@gmail.com>",
+    "previewPath": null
+  },
+  {
+    "id": "04ada448-e26a-445a-8a32-ce42c3a6d876",
+    "createdAt": "2026-06-02T23:23:13.384Z",
+    "event": "auth.password_reset_requested",
+    "email": "hcnmoula15@gmail.com",
+    "knownUser": false
+  },
+  {
+    "id": "f71b13c8-ef9f-4fd3-a332-a87aba50d90c",
+    "createdAt": "2026-06-02T23:24:23.278Z",
+    "event": "auth.password_reset_requested",
+    "email": "hcnmoula15@gmail.com",
+    "knownUser": false
+  },
+  {
+    "id": "f7154062-d77a-486b-a449-2518689b8e12",
+    "createdAt": "2026-06-03T09:39:58.834Z",
+    "event": "auth.login_code_send_failed",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "email": "luckase40@gmail.com",
+    "error": "getaddrinfo ENOTFOUND smtp.gmail.com"
+  },
+  {
+    "id": "9e3533f7-5905-4cc7-b580-d38bb5fb1ff2",
+    "createdAt": "2026-06-03T09:40:35.728Z",
+    "event": "auth.login_code_sent",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "email": "luckase40@gmail.com",
+    "mode": "smtp",
+    "messageId": "<84925452-59a5-42e2-a46e-c62d30c4526a@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-06-03T09:50:33.819Z"
+  },
+  {
+    "id": "db2729ca-cd74-4fd5-848a-497d80ee8566",
+    "createdAt": "2026-06-03T09:40:59.111Z",
+    "event": "auth.login_success",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "email": "luckase40@gmail.com"
+  },
+  {
+    "id": "6536ff27-bdb6-4ee5-af09-f6f5236608f9",
+    "createdAt": "2026-06-03T09:41:19.162Z",
+    "event": "auth.logout",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "email": "luckase40@gmail.com"
+  },
+  {
+    "id": "447b9fc9-6d5e-459d-ac3e-f1dd9d9c7cd1",
+    "createdAt": "2026-06-03T09:42:12.020Z",
+    "event": "auth.login_code_sent",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "email": "luckase40@gmail.com",
+    "mode": "smtp",
+    "messageId": "<3185840e-d934-4e1b-8788-314e6480699d@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-06-03T09:52:10.226Z"
+  },
+  {
+    "id": "564262f5-9889-44d7-82eb-0673d2ea1e3a",
+    "createdAt": "2026-06-03T09:42:34.599Z",
+    "event": "auth.login_success",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "email": "luckase40@gmail.com"
+  },
+  {
+    "id": "a493d04d-2801-4ecb-994c-141c942ef839",
+    "createdAt": "2026-06-03T09:43:02.885Z",
+    "event": "auth.logout",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "email": "luckase40@gmail.com"
+  },
+  {
+    "id": "457f9134-5998-4ea2-942b-f594f4820dfb",
+    "createdAt": "2026-06-03T10:53:21.475Z",
+    "event": "auth.captcha_failed",
+    "reason": "unknown",
+    "route": "login_request_code",
+    "email": "luckase40@gmail.com"
+  },
+  {
+    "id": "4e6b8583-10c4-4327-be3b-9ebac74d44f8",
+    "createdAt": "2026-06-03T10:53:32.328Z",
+    "event": "auth.login_code_sent",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "email": "luckase40@gmail.com",
+    "mode": "smtp",
+    "messageId": "<074e29c9-7c2e-483c-8120-b65bb941df42@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-06-03T11:03:30.203Z"
+  },
+  {
+    "id": "be706be0-8e95-4544-9a77-38cf589f1ad9",
+    "createdAt": "2026-06-03T10:53:51.378Z",
+    "event": "auth.login_success",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "email": "luckase40@gmail.com"
+  },
+  {
+    "id": "f2fd093e-41d4-42ee-b20b-e8865638b9c6",
+    "createdAt": "2026-06-03T10:54:18.375Z",
+    "event": "auth.logout",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "email": "luckase40@gmail.com"
+  },
+  {
+    "id": "6a53dea1-2608-421a-84c9-414b28b516ff",
+    "createdAt": "2026-06-03T11:12:13.986Z",
+    "event": "auth.captcha_failed",
+    "reason": "unknown",
+    "route": "login_request_code",
+    "email": "luckase40@gmail.com"
+  },
+  {
+    "id": "67f091a4-639c-4671-a027-be80e9254338",
+    "createdAt": "2026-06-03T11:12:20.660Z",
+    "event": "auth.login_code_send_failed",
+    "patientId": "7a667a48-bed9-49d0-af21-45e9f6485b8f",
+    "email": "luckase40@gmail.com",
+    "error": "connect EHOSTUNREACH 142.251.31.108:587"
+  },
+  {
+    "id": "dd66bd51-e161-4bc2-99fa-e9fc9450f09e",
+    "createdAt": "2026-06-03T11:27:06.930Z",
+    "event": "patient.registered",
+    "patientId": "fc898690-7807-4848-8be0-335e31171f6f",
+    "email": "plugslei@gmail.com"
+  },
+  {
+    "id": "b8a86b5a-cda8-42c2-9b42-1c24f9ac6188",
+    "createdAt": "2026-06-03T20:24:20.726Z",
+    "event": "auth.password_reset_email_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<3b316e62-815a-433b-8a8c-71f5f57ce445@gmail.com>",
+    "previewPath": null
+  },
+  {
+    "id": "4b155d0c-1535-4f6e-b16a-06db0770f0f7",
+    "createdAt": "2026-06-04T08:29:03.555Z",
+    "event": "auth.password_reset_email_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<526bc72e-6023-4b36-ab7d-e16ee5e4b5fc@gmail.com>",
+    "previewPath": null
+  },
+  {
+    "id": "e6dc566b-82f8-4b39-b10b-d5b8bc4c0371",
+    "createdAt": "2026-06-06T12:54:41.834Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<36da327c-a972-4855-b5b4-4832642ea06f@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-06-06T13:04:40.076Z"
+  },
+  {
+    "id": "4e2f38e7-4081-4b59-896c-444d683e7d17",
+    "createdAt": "2026-06-06T12:56:07.655Z",
+    "event": "auth.login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "7ecf3560-6ec7-4f05-a448-2898bb16300c",
+    "createdAt": "2026-06-06T14:47:10.216Z",
+    "event": "auth.logout",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "183bb6d1-99ca-4018-b211-ccda4c3f44c2",
+    "createdAt": "2026-06-06T16:51:28.765Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<f640a953-6e37-4a1b-8369-fd652ccd9ddc@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-06-06T17:01:27.403Z"
+  },
+  {
+    "id": "44c9c91c-6f0d-4167-8cb6-e6541f72f7a3",
+    "createdAt": "2026-06-06T16:52:05.428Z",
+    "event": "auth.login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "3689b2ab-b6f5-4024-9ce1-20a8495fdfce",
+    "createdAt": "2026-06-06T16:56:15.933Z",
+    "event": "auth.logout",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "d3671064-16de-4795-a49b-8e1a013fa263",
+    "createdAt": "2026-06-07T13:40:44.329Z",
+    "event": "auth.login_code_sent",
+    "patientId": "dbc4d397-47e9-424c-b159-d876feeb3c4e",
+    "email": "hcnkc23@gmail.com",
+    "mode": "smtp",
+    "messageId": "<3aafbafa-1d0c-4a61-a0f3-927bd679b8e8@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-06-07T13:50:42.492Z"
+  },
+  {
+    "id": "bdef9a97-0cad-41f1-88b4-487d60fc86d8",
+    "createdAt": "2026-06-07T13:41:19.954Z",
+    "event": "auth.login_success",
+    "patientId": "dbc4d397-47e9-424c-b159-d876feeb3c4e",
+    "email": "hcnkc23@gmail.com"
+  },
+  {
+    "id": "c1751cc8-06ea-4f29-b2c3-d97954d249f3",
+    "createdAt": "2026-06-07T13:41:40.167Z",
+    "event": "auth.logout",
+    "patientId": "dbc4d397-47e9-424c-b159-d876feeb3c4e",
+    "email": "hcnkc23@gmail.com"
+  },
+  {
+    "id": "345f20f2-3fcc-4967-b3a2-81fa8f403b42",
+    "createdAt": "2026-06-07T13:43:07.853Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<93f48302-68bb-47d5-9257-85f68b25c78d@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-06-07T13:53:06.138Z"
+  },
+  {
+    "id": "781ef343-ffa4-401e-a2b0-6e0ee5963d52",
+    "createdAt": "2026-06-07T13:43:33.231Z",
+    "event": "auth.login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "aa6cd35d-013a-4821-8658-7dd0f719a5bc",
+    "createdAt": "2026-06-07T13:47:10.014Z",
+    "event": "auth.logout",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "252e9b4d-1e58-4f17-9c48-1e3f57afaa30",
+    "createdAt": "2026-06-07T13:54:17.856Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<7d012c43-b592-4238-b9ed-e2ae37a8c3bd@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-06-07T14:04:16.539Z"
+  },
+  {
+    "id": "1c024f3f-9ab4-42e2-a7be-34329361ac46",
+    "createdAt": "2026-06-07T13:54:48.974Z",
+    "event": "auth.login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "1e107b60-920f-4284-bd24-3bae1006082b",
+    "createdAt": "2026-06-07T13:56:07.090Z",
+    "event": "auth.logout",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "52f440f0-0b5a-4a59-a3d1-6fbd05c1f326",
+    "createdAt": "2026-06-08T06:06:07.128Z",
+    "event": "auth.password_reset_email_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<b785f35f-db04-4d66-996e-6aae223bf06c@gmail.com>",
+    "previewPath": null
+  },
+  {
+    "id": "71781626-7f3f-4a4a-b921-e6b552f72176",
+    "createdAt": "2026-06-09T22:02:27.981Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<171a5635-d1cb-44dc-bbb2-c1188acbbd90@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-06-09T22:12:26.517Z"
+  },
+  {
+    "id": "c083e7ee-7622-4ca7-893c-137a361f10be",
+    "createdAt": "2026-06-09T22:03:42.182Z",
+    "event": "auth.login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "ca450c7c-cdcb-4330-9aa3-cb8f9045dfc7",
+    "createdAt": "2026-06-09T22:06:06.302Z",
+    "event": "auth.logout",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "41edf69d-9258-4c55-816d-33320bb199aa",
+    "createdAt": "2026-06-09T22:07:27.488Z",
+    "event": "report.created",
+    "reportId": "6b91b8c7-29c3-4633-bdbb-8577a0758d75",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "dossierNumber": "123AB456CD789EF",
+    "status": "sample_received",
+    "source": "internal_api"
+  },
+  {
+    "id": "07830815-58a6-49c6-8f4e-234ab897f6a2",
+    "createdAt": "2026-06-09T22:08:01.818Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<11d262a7-a4e2-4e98-9ffb-92f04953b6f2@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-06-09T22:18:00.173Z"
+  },
+  {
+    "id": "6e8f4060-b71a-4ba5-a44c-e51c10fbe628",
+    "createdAt": "2026-06-09T22:08:26.179Z",
+    "event": "auth.login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "e08eceef-8a40-4444-a796-41c89fbc9143",
+    "createdAt": "2026-06-09T22:09:45.832Z",
+    "event": "report.updated_to_ready",
+    "reportId": "6b91b8c7-29c3-4633-bdbb-8577a0758d75",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "dossierNumber": "123AB456CD789EF",
+    "status": "ready",
+    "source": "internal_api"
+  },
+  {
+    "id": "3bb7aa84-9921-476b-a65b-8a06dca4ad0a",
+    "createdAt": "2026-06-09T22:10:22.821Z",
+    "event": "auth.logout",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "753ea931-f3e9-4c88-b898-d511dfa52e39",
+    "createdAt": "2026-06-09T22:11:10.625Z",
+    "event": "auth.password_reset_email_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<316c82e7-eb1d-473f-84fc-9b5dc168bbf8@gmail.com>",
+    "previewPath": null
+  },
+  {
+    "id": "3c89ae80-f05e-49da-8560-b2067657943e",
+    "createdAt": "2026-06-10T08:00:35.351Z",
+    "event": "patient.registered",
+    "patientId": "89e12373-0ba0-4759-aa93-b595f47278fe",
+    "email": "a.tazibt@gmail.com"
+  },
+  {
+    "id": "d244ca93-c0e4-45e6-8b2c-29950ae92714",
+    "createdAt": "2026-06-10T08:01:03.917Z",
+    "event": "auth.login_code_sent",
+    "patientId": "89e12373-0ba0-4759-aa93-b595f47278fe",
+    "email": "a.tazibt@gmail.com",
+    "mode": "smtp",
+    "messageId": "<a2bcea70-87e5-4037-8620-7e3395df5033@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-06-10T08:11:00.136Z"
+  },
+  {
+    "id": "485babe7-d8f8-425d-8777-78f6d0bc6176",
+    "createdAt": "2026-06-10T08:01:26.096Z",
+    "event": "auth.login_success",
+    "patientId": "89e12373-0ba0-4759-aa93-b595f47278fe",
+    "email": "a.tazibt@gmail.com"
+  },
+  {
+    "id": "b398a624-3626-444a-841b-4d3758e776a1",
+    "createdAt": "2026-06-10T08:02:43.727Z",
+    "event": "auth.logout",
+    "patientId": "89e12373-0ba0-4759-aa93-b595f47278fe",
+    "email": "a.tazibt@gmail.com"
+  },
+  {
+    "id": "3a9f7b95-0e52-4551-96fc-630c3e71ddcc",
+    "createdAt": "2026-06-10T08:08:36.819Z",
+    "event": "auth.captcha_failed",
+    "reason": "unknown",
+    "route": "login_request_code",
+    "email": "a.tazibt@gmail.com"
+  },
+  {
+    "id": "50d65b48-a40e-4d58-936a-64273faabdcc",
+    "createdAt": "2026-06-10T08:08:38.589Z",
+    "event": "auth.login_code_sent",
+    "patientId": "89e12373-0ba0-4759-aa93-b595f47278fe",
+    "email": "a.tazibt@gmail.com",
+    "mode": "smtp",
+    "messageId": "<fd1d5e55-7b26-4416-80ac-0792f4c48795@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-06-10T08:18:36.555Z"
+  },
+  {
+    "id": "d4d79eae-b734-407a-98ac-8eeff1dee358",
+    "createdAt": "2026-06-10T08:08:57.077Z",
+    "event": "auth.login_success",
+    "patientId": "89e12373-0ba0-4759-aa93-b595f47278fe",
+    "email": "a.tazibt@gmail.com"
+  },
+  {
+    "id": "75e9644d-43bd-41b0-bc3d-8158c3527053",
+    "createdAt": "2026-06-10T08:11:11.307Z",
+    "event": "report.created",
+    "reportId": "dd37988e-5aad-4c06-ac8a-8c5b3ed30534",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "dossierNumber": "123AB456CD789EF",
+    "status": "sample_received",
+    "source": "internal_api"
+  },
+  {
+    "id": "bbb7007a-ccf9-474e-bfee-261d9f32afe9",
+    "createdAt": "2026-06-10T08:11:25.175Z",
+    "event": "auth.logout",
+    "patientId": "89e12373-0ba0-4759-aa93-b595f47278fe",
+    "email": "a.tazibt@gmail.com"
+  },
+  {
+    "id": "3d0bb28b-98c8-4c11-a14d-9bab4784dcf0",
+    "createdAt": "2026-06-10T08:11:56.616Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<f12bb20b-8ec5-415b-91ce-6391564d87a1@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-06-10T08:21:54.275Z"
+  },
+  {
+    "id": "f1967e14-3750-40ea-9664-5b0fa60c1d6b",
+    "createdAt": "2026-06-10T08:12:20.685Z",
+    "event": "auth.login_success",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "81cfe026-331c-471c-b786-6039a2b15827",
+    "createdAt": "2026-06-10T08:13:52.462Z",
+    "event": "report.updated_to_ready",
+    "reportId": "dd37988e-5aad-4c06-ac8a-8c5b3ed30534",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "dossierNumber": "123AB456CD789EF",
+    "status": "ready",
+    "source": "internal_api"
+  },
+  {
+    "id": "bc41ea8c-97be-4911-ab22-07abdcc4717c",
+    "createdAt": "2026-06-10T08:14:43.896Z",
+    "event": "auth.logout",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "25a57ae7-e350-4e15-be40-770777ac0fa2",
+    "createdAt": "2026-06-11T14:24:03.288Z",
+    "event": "patient.registered",
+    "patientId": "0589ba79-df20-4a31-9e2c-6c3a40573937",
+    "email": "liliakaci490@gmail.com"
+  },
+  {
+    "id": "cb26bdef-19df-4fe0-a1e0-708eae3e915f",
+    "createdAt": "2026-06-11T14:24:17.150Z",
+    "event": "auth.login_code_sent",
+    "patientId": "0589ba79-df20-4a31-9e2c-6c3a40573937",
+    "email": "liliakaci490@gmail.com",
+    "mode": "smtp",
+    "messageId": "<f8c6948d-ea85-4922-9ba5-38d4656a4f24@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-06-11T14:34:14.369Z"
+  },
+  {
+    "id": "6bd7a5a4-2332-43c3-863f-b3e62fae47e7",
+    "createdAt": "2026-06-11T14:24:49.202Z",
+    "event": "auth.login_success",
+    "patientId": "0589ba79-df20-4a31-9e2c-6c3a40573937",
+    "email": "liliakaci490@gmail.com"
+  },
+  {
+    "id": "edf47eb5-3e1e-4976-8671-3cf5c3f4610b",
+    "createdAt": "2026-06-11T14:25:07.550Z",
+    "event": "auth.logout",
+    "patientId": "0589ba79-df20-4a31-9e2c-6c3a40573937",
+    "email": "liliakaci490@gmail.com"
+  },
+  {
+    "id": "e7de9021-a61a-4171-8506-7a86615c01d5",
+    "createdAt": "2026-06-11T14:29:28.498Z",
+    "event": "auth.captcha_failed",
+    "reason": "unknown",
+    "route": "login_request_code",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "b17bf4bd-4898-4e7e-8ce0-f9b92206ae04",
+    "createdAt": "2026-06-11T14:29:36.682Z",
+    "event": "auth.captcha_failed",
+    "reason": "unknown",
+    "route": "login_request_code",
+    "email": "hcnkc04@gmail.com"
+  },
+  {
+    "id": "70482aa9-3724-473e-b097-009bd5807ea5",
+    "createdAt": "2026-06-11T14:29:38.602Z",
+    "event": "auth.login_code_sent",
+    "patientId": "477dffab-9686-4828-8687-577d1af82021",
+    "email": "hcnkc04@gmail.com",
+    "mode": "smtp",
+    "messageId": "<1f4cceec-9e31-4e6b-b265-012dfaa2e61e@gmail.com>",
+    "previewPath": null,
+    "expiresAt": "2026-06-11T14:39:35.720Z"
+  }
+]

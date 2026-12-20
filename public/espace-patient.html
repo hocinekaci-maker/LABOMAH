@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LABOMAH - Connexion</title>
+    <link rel="stylesheet" href="/assets/style.css?v=2.0.7-human-student-cleanup" />
+  </head>
+  <body class="labomah-theme">
+    <main class="auth-shell">
+      <section class="auth-card login-card">
+        <div class="card-topbar">
+          <div class="logo-line">
+            <span class="brand-logo-wrap">
+              <img class="brand-logo" src="/assets/labomah-icon.png" alt="Logo LABOMAH" />
+            </span>
+            <span class="brand-mini">LABOMAH</span>
+          </div>
+          <div class="topbar-controls">
+            <select class="space-select" data-space-switch data-current-space="/espace-patient.html" aria-label="Choix d'espace">
+              <option value="/espace-patient.html" selected>Espace Patient</option>
+              <option value="/espace-biologiste.html">Espace biologiste</option>
+            </select>
+            <select class="lang-select" aria-label="Choix de langue">
+              <option value="fr" selected>Francais</option>
+              <option value="ar">Arabe</option>
+              <option value="en">English</option>
+            </select>
+          </div>
+        </div>
+
+        <h1 data-i18n="login_title">Vous avez déjà cree votre Espace Patient LABOMAH</h1>
+        <p class="subtitle center-text" data-i18n="login_subtitle">Indiquez vos identifiants de connexion</p>
+        <p class="hint center-text" data-i18n="login_hint_1">Par mesure de securite votre session expirera apres 15 minutes d'inactivite.</p>
+        <p class="hint center-text" data-i18n="login_hint_2">
+          Afin de proteger votre espace patient, nous renforcons progressivement la securite des mots de passe.
+          Si votre connexion echoue, merci de creer un nouveau mot de passe via le lien Mot de passe oublie.
+        </p>
+        <p class="hint center-text" data-i18n="login_hint_3">
+          Si vous avez recu un mail de la part de LABOMAH, la reinitialisation de votre mot de passe sera
+          effective entre 24 et 48h.
+        </p>
+
+        <form id="loginForm" class="form visible">
+          <input
+            class="credential-field"
+            name="email"
+            type="email"
+            autocomplete="username"
+            data-i18n-placeholder="placeholder_email"
+            placeholder="E-mail"
+            required
+          />
+
+          <div class="password-wrap">
+            <input
+              class="credential-field"
+              id="loginPassword"
+              name="password"
+              type="password"
+              autocomplete="current-password"
+              data-i18n-placeholder="placeholder_password"
+              placeholder="Mot de passe"
+              required
+            />
+            <button
+              id="toggleLoginPassword"
+              type="button"
+              class="password-toggle"
+              aria-label="Afficher le mot de passe"
+              aria-pressed="false"
+            >
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M2 12C4.4 7.8 8 5.8 12 5.8C16 5.8 19.6 7.8 22 12C19.6 16.2 16 18.2 12 18.2C8 18.2 4.4 16.2 2 12Z"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <circle cx="12" cy="12" r="2.8" stroke="currentColor" stroke-width="1.8" />
+              </svg>
+            </button>
+          </div>
+
+          <div id="accountCodeStep" class="hidden">
+            <label data-i18n="label_temp_code">Code temporaire recu par email</label>
+            <input id="loginPersonalCode" name="personalCode" type="text" />
+            <p class="hint" data-i18n="code_step_hint">Un code vous sera envoye apres le premier clic sur Se connecter.</p>
+          </div>
+
+          <!-- Captcha -->
+          <label id="loginCaptchaLabel" class="captcha-label">Captcha</label>
+          <div class="captcha-row">
+            <input
+              id="loginCaptchaAnswer"
+              name="captchaAnswer"
+              type="text"
+              placeholder="Votre reponse"
+              required
+            />
+            <button id="loginCaptchaRefresh" type="button" class="ghost captcha-refresh">Nouveau</button>
+          </div>
+          <input id="loginCaptchaToken" name="captchaToken" type="hidden" />
+
+          <button id="loginSubmitBtn" type="submit" class="primary full-btn" data-i18n="btn_login">Se connecter</button>
+          <button id="openRegisterBtn" type="button" class="primary full-btn" data-i18n="btn_create_account">Creer un compte</button>
+
+          <div class="help-links">
+            <a class="forgot-link help-ico" href="/guide-utilisateur.html#faq" data-i18n="help_connection">Aide / Probleme de connexion</a>
+            <a class="forgot-link key-ico" href="/mot-de-passe-oublie.html" data-i18n="help_forgot_password">Mot de passe oublie ?</a>
+          </div>
+        </form>
+
+
+
+        <form id="registerForm" class="form hidden register-panel">
+          <h2 data-i18n="register_title" style="color: #ffffff;">Creation du compte patient</h2>
+
+          <label data-i18n="label_first_name">Prenom</label>
+          <input name="firstName" type="text" required />
+
+          <label data-i18n="label_last_name">Nom</label>
+          <input name="lastName" type="text" required />
+
+          <label data-i18n="label_email">Email</label>
+          <input name="email" type="email" required />
+
+          <label data-i18n="label_birth_date">Date de naissance</label>
+          <input name="birthDate" type="date" required />
+
+          <label data-i18n="label_password">Mot de passe</label>
+          <input name="password" type="password" required />
+
+          <label data-i18n="label_password_confirm">Confirmation mot de passe</label>
+          <input name="passwordConfirm" type="password" required />
+
+          <!-- Captcha -->
+          <label id="registerCaptchaLabel" class="captcha-label">Captcha</label>
+          <div class="captcha-row">
+            <input
+              id="registerCaptchaAnswer"
+              name="captchaAnswer"
+              type="text"
+              placeholder="Votre reponse"
+              required
+            />
+            <button id="registerCaptchaRefresh" type="button" class="ghost captcha-refresh">Nouveau</button>
+          </div>
+          <input id="registerCaptchaToken" name="captchaToken" type="hidden" />
+
+          <button type="submit" class="primary full-btn" data-i18n="btn_validate_creation">Valider la creation</button>
+          <button id="closeRegisterBtn" type="button" class="primary full-btn" data-i18n="btn_back_login">Retour connexion</button>
+        </form>
+
+        <p id="authMessage" class="message"></p>
+      </section>
+    </main>
+    <script src="/assets/space-switch.js"></script>
+    <script src="/assets/choix-de-langue.js"></script>
+    <script src="/assets/espace-patient.js?v=20260601-captcha"></script>
+  </body>
+</html>
+

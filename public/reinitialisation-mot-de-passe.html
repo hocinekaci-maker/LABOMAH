@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Reinitialiser mot de passe</title>
+    <link rel="stylesheet" href="/assets/style.css?v=20260526-premium-buttons" />
+  </head>
+  <body class="labomah-theme">
+    <main class="auth-shell">
+      <section class="auth-card">
+        <h1>Nouveau mot de passe</h1>
+        <p class="subtitle">
+          Entrez votre nouveau mot de passe. Le lien email expire apres un delai de securite.
+        </p>
+
+        <form id="resetForm" class="form visible">
+          <label>Nouveau mot de passe</label>
+          <input id="newPassword" name="password" type="password" required />
+
+          <label>Confirmation</label>
+          <input id="newPasswordConfirm" name="passwordConfirm" type="password" required />
+
+          <button type="submit" class="primary">Changer le mot de passe</button>
+        </form>
+
+        <p id="resetMessage" class="message"></p>
+        <div class="quick-links">
+          <a class="link-btn" href="/espace-patient.html">Retour</a>
+        </div>
+      </section>
+    </main>
+    <script src="/assets/reinitialisation-mot-de-passe.js"></script>
+  </body>
+</html>

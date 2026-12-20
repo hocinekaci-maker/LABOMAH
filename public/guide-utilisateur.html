@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LABOMAH - Guide utilisateur</title>
+    <link rel="stylesheet" href="/assets/style.css?v=2.0.7-human-student-cleanup" />
+  </head>
+  <body class="labomah-theme">
+    <main class="home-shell">
+      <!-- Barre de navigation -->
+      <nav class="home-nav">
+        <div class="nav-brand">
+          <img class="nav-logo" src="/assets/labomah-icon.png" alt="Logo LABOMAH" />
+          <div>
+            <span class="nav-title">LABOMAH</span>
+            <span class="nav-badge" data-i18n="nav_badge_guide">Guide Utilisateur</span>
+          </div>
+        </div>
+        <div class="nav-actions">
+          <select class="lang-select" aria-label="Choix de langue">
+              <option value="fr" selected>Francais</option>
+              <option value="ar">Arabe</option>
+              <option value="en">English</option>
+            </select>
+          <a href="/espace-patient.html" class="back-btn" data-i18n="back_btn_login">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+            Retour à la connexion
+          </a>
+        </div>
+      </nav>
+
+      <!-- Grille principale de la page (2 colonnes) -->
+      <div class="home-grid">
+        <!-- Colonne principale (gauche) : Timeline des étapes -->
+        <div class="home-main-col">
+          <section class="home-card">
+            <h1 data-i18n="guide_main_title">Consultez vos résultats en ligne sur LABOMAH</h1>
+            <p class="home-lead" data-i18n="guide_lead">
+              LABOMAH est votre espace en ligne, personnel et sécurisé, où sont stockés vos comptes-rendus
+              d'analyses. Avec vos identifiants, vous pouvez vous connecter 24h/24 depuis ordinateur, tablette ou
+              smartphone.
+            </p>
+
+            <h2 data-i18n="guide_how_works">Comment ça marche ?</h2>
+            <div class="steps-timeline">
+              <div class="step-timeline-item">
+                <div class="step-number">1</div>
+                <div class="step-content">
+                  <h3 data-i18n="guide_step_1_title">Enregistrement du dossier</h3>
+                  <p data-i18n="guide_step_1_desc">Le laboratoire enregistre votre dossier patient et votre demande d'analyse.</p>
+                </div>
+              </div>
+              <div class="step-timeline-item">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                  <h3 data-i18n="guide_step_2_title">Suivi en temps réel</h3>
+                  <p data-i18n="guide_step_2_desc">Quand vos échantillons sont reçus, le statut passe automatiquement à <strong>En attente</strong>.</p>
+                </div>
+              </div>
+              <div class="step-timeline-item">
+                <div class="step-number">3</div>
+                <div class="step-content">
+                  <h3 data-i18n="guide_step_3_title">Connexion sécurisée</h3>
+                  <p data-i18n="guide_step_3_desc">Connectez-vous avec votre email et votre mot de passe habituels.</p>
+                </div>
+              </div>
+              <div class="step-timeline-item">
+                <div class="step-number">4</div>
+                <div class="step-content">
+                  <h3 data-i18n="guide_step_4_title">Validation MFA</h3>
+                  <p data-i18n="guide_step_4_desc">Un code de connexion temporaire est envoyé à votre email pour valider l'accès.</p>
+                </div>
+              </div>
+              <div class="step-timeline-item">
+                <div class="step-number">5</div>
+                <div class="step-content">
+                  <h3 data-i18n="guide_step_5_title">Consultation & PDF</h3>
+                  <p data-i18n="guide_step_5_desc">Quand les résultats sont prêts, vous pouvez les consulter en ligne et les télécharger en PDF.</p>
+                </div>
+              </div>
+              <div class="step-timeline-item">
+                <div class="step-number">6</div>
+                <div class="step-content">
+                  <h3 data-i18n="guide_step_6_title">Historique & Archivage</h3>
+                  <p data-i18n="guide_step_6_desc">Vous retrouvez aussi l'historique complet de vos analyses précédentes dans votre espace patient.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="home-cta-wrap">
+              <a class="home-cta" href="/espace-patient.html" data-i18n="btn_connect_portal">Se connecter à LABOMAH</a>
+            </div>
+          </section>
+        </div>
+
+        <!-- Colonne latérale (droite) : Infos clés et FAQ -->
+        <div class="home-sidebar-col">
+          <section class="home-card highlight-card">
+            <div class="highlight-badge" data-i18n="guide_did_you_know_badge">💡 Le saviez-vous ?</div>
+            <p data-i18n="guide_did_you_know_text">
+              Pour des raisons de sécurité, le code de connexion est temporaire et se renouvelle à chaque nouvelle
+              connexion. Cela protège vos données médicales en cas de fuite de votre mot de passe.
+            </p>
+          </section>
+
+          <section id="faq" class="home-card faq-card">
+            <h2 data-i18n="guide_faq_title">Questions fréquentes</h2>
+            <p class="faq-subtitle" data-i18n="guide_faq_subtitle">Des difficultés à accéder à votre espace patient ?</p>
+            
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary data-i18n="faq_1_q">C'est ma première connexion et cela ne fonctionne pas.</summary>
+                <p data-i18n="faq_1_a">
+                  Vérifiez d'abord votre email et mot de passe. Si le problème persiste, cliquez sur "Mot de passe oublié ?"
+                  puis suivez la procédure.
+                </p>
+              </details>
+
+              <details class="faq-item">
+                <summary data-i18n="faq_2_q">Je n'arrive pas à me connecter, mon identifiant n'est pas reconnu.</summary>
+                <p data-i18n="faq_2_a">
+                  Assurez-vous d'utiliser le même email que celui fourni lors de la création de votre dossier au laboratoire.
+                </p>
+              </details>
+
+              <details class="faq-item">
+                <summary data-i18n="faq_3_q">Pourquoi mon compte est-il temporairement bloqué ?</summary>
+                <p data-i18n="faq_3_a">
+                  Après plusieurs tentatives incorrectes, un délai de sécurité est appliqué. Réessayez après la fin de ce délai.
+                </p>
+              </details>
+
+              <details class="faq-item">
+                <summary data-i18n="faq_4_q">Je n'ai pas reçu mon code de connexion par email.</summary>
+                <p data-i18n="faq_4_a">
+                  Vérifiez vos spams / courriers indésirables. Si besoin, relancez la connexion pour recevoir un nouveau code.
+                </p>
+              </details>
+
+              <details class="faq-item">
+                <summary data-i18n="faq_5_q">Je vois mon analyse mais je ne peux pas télécharger le PDF.</summary>
+                <p data-i18n="faq_5_a">
+                  Le téléchargement est possible uniquement pour les analyses au statut "Prêt". Si le statut est "En attente", le résultat n'est pas encore validé.
+                </p>
+              </details>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+    <script src="/assets/choix-de-langue.js?v=2.0.7-human-student-cleanup"></script>
+  </body>
+</html>
