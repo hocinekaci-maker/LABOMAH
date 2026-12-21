@@ -4,7 +4,9 @@ const rootDir = path.resolve(__dirname, "..");
 const port = Number(process.env.PORT || 4000);
 const storageRoot = process.env.STORAGE_ROOT
   ? path.resolve(process.env.STORAGE_ROOT)
-  : rootDir;
+  : process.env.VERCEL
+    ? "/tmp/labomah"
+    : rootDir;
 
 module.exports = {
   port,
