@@ -111,9 +111,13 @@ app.use((error, req, res, next) => {
   });
 });
 
-app.listen(port, () => {
-  console.log(`Serveur LABOMAH actif sur http://localhost:${port}`);
-  console.log(`  → Espace patient     : http://localhost:${port}/espace-patient`);
-  console.log(`  → Espace biologiste  : http://localhost:${port}/espace-biologiste`);
-  console.log(`  → Guide utilisateur  : http://localhost:${port}/guide-utilisateur`);
-});
+if (!process.env.VERCEL) {
+  app.listen(port, () => {
+    console.log(`Serveur LABOMAH actif sur http://localhost:${port}`);
+    console.log(`  → Espace patient     : http://localhost:${port}/espace-patient`);
+    console.log(`  → Espace biologiste  : http://localhost:${port}/espace-biologiste`);
+    console.log(`  → Guide utilisateur  : http://localhost:${port}/guide-utilisateur`);
+  });
+}
+
+module.exports = app;
