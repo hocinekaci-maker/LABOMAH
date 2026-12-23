@@ -10,13 +10,14 @@
 
 - **Portail Patient** : permettre aux patients de consulter et télécharger leurs résultats d'analyses médicales au format PDF de manière sécurisée (via compte ou code d'accès patient).
 - **Espace Biologiste** : offrir aux biologistes une interface dédiée pour gérer les dossiers, valider les rapports et suivre le workflow de mise à disposition des résultats.
-- **Sécurité & Traçabilité** : protéger l'accès aux données sensibles grâce à l'authentification JWT, au hachage des mots de passe, à la limitation de débit (*rate limiting*), à la protection des en-têtes HTTP et à un journal d'audit.
+- **Sécurité & Traçabilité** : protéger l'accès aux données sensibles grâce à l'authentification JWT, au hachage des mots de passe, à la limitation de débit (_rate limiting_), à la protection des en-têtes HTTP et à un journal d'audit.
 
 ---
 
 ## 2. Technologies utilisées
 
 ### Backend
+
 - **Node.js** & **Express 5** (serveur web et API REST)
 - **JSON Web Tokens (`jsonwebtoken`)** (authentification stateless)
 - **bcryptjs** (hachage sécurisé des mots de passe)
@@ -26,9 +27,11 @@
 - **dotenv** (gestion des variables d'environnement)
 
 ### Frontend
+
 - **HTML5 / CSS3 / JavaScript (Vanilla)** (interfaces multi-espaces : Patient, Biologiste, Guide utilisateur, Support multilingue)
 
 ### Déploiement
+
 - **Vercel** (`@vercel/node` via `vercel.json`)
 
 ---
@@ -64,11 +67,13 @@ LABOMAH/
 ## 4. Installation et lancement en local
 
 ### Prérequis
+
 - **Node.js** (v18+ recommandé) et **npm**
 
 ### Étapes
 
 1. **Cloner le dépôt et installer les dépendances** :
+
    ```bash
    git clone https://github.com/hocinekaci-maker/LABOMAH.git
    cd LABOMAH
@@ -79,6 +84,7 @@ LABOMAH/
    Créer un fichier `.env` à la racine du projet avec les variables nécessaires (port, secret JWT, configuration SMTP pour Nodemailer, etc.).
 
 3. **Initialiser les données de démonstration (optionnel)** :
+
    ```bash
    npm run seed
    ```
@@ -92,4 +98,4 @@ LABOMAH/
 
 ## 5. Auteur
 
-- **PFE Groupe 2** — [hocinekaci-maker](https://github.com/hocinekaci-maker)
+- [hocinekaci-maker](https://github.com/hocinekaci-maker)
